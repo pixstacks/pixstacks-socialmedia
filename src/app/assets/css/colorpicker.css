@@ -1,0 +1,72 @@
+.react-colorful {
+  height: 170px !important;
+  width: 170px !important;
+}
+
+.react-colorful__pointer {
+  height: 20px !important;
+  width: 20px !important;
+}
+
+.react-colorful__hue {
+  height: 20px !important;
+}
+
+.react-colorful__alpha,
+.react-colorful__hue {
+  height: 20px !important;
+}
+
+.pxu_color_picker_main {
+  position: relative;
+}
+
+.color_picker_wrapper {
+  padding: 5px;
+  background: white;
+  width: max-content;
+  height: max-content;
+  position: absolute;
+  z-index: 9999;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  border-radius: 10px;
+  width: 180px !important;
+}
+
+.color_picker_select {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 5px;
+  border-radius: 4px;
+  justify-content: center;
+  align-items: center;
+}
+
+.color_picker_colors {
+  height: 18px;
+  width: 18px;
+  border-radius: 4px;
+}
+
+.color_picker_input {
+  height: 24px;
+  width: 100%;
+  color: #69767a;
+  font-weight: 600;
+}
+
+.color_picker_input_wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0px 10px;
+  gap: 2px;
+}
+
+.color_picker_input_wrapper div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 4px;
+}

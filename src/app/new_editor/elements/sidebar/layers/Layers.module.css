@@ -1,0 +1,87 @@
+.layer_list > .layer_item{
+    display: grid;
+    align-items: center;
+    grid-template-columns: 14px 1fr;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.layer_list > .layer_item > .layer_item_inner{
+    display: grid;
+    grid-template-columns: 1fr 52px;
+    gap: 10px;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #FFFFFF;
+    border: 1px solid var(--line-color);
+    position: relative;
+}
+.layer_list > .layer_item > .layer_item_inner > .layer_click{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    cursor: pointer;
+    border-radius: 8px;
+}
+.layer_list > .layer_item.active > .layer_item_inner{
+    border-color: var(--primary-color);
+    box-shadow: 0px 0px 0px 1px var(--primary-color);
+}
+.layer_item_dragger{
+    color: var(--text-color);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: move;
+}
+.layer_name{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+.layer_name > .layer_item_icon{
+    width: 16px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.layer_name > .layer_item_icon > svg{
+    width: 16px;
+}
+.layer_controls{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.layer_controls > .layer_control_btn{
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--text-color);
+    background-color: #F3F3F3;
+    z-index: 1;
+}
+.layer_controls > .layer_control_btn > svg{
+    width: 14px;
+    height: 14px;
+}
+.layer_controls > .layer_control_btn:hover{
+    background-color: rgba(var(--primary-color-rgb), 0.1);
+    color: var(--primary-color);
+}
+.layer_controls > .layer_control_btn.active{
+    background-color: rgba(var(--primary-color-rgb), 0.1);
+    color: var(--primary-color);
+}

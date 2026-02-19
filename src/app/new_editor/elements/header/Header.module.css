@@ -1,0 +1,53 @@
+.header_wrapper{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 50px;
+    background-color: #ffffff;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 999;
+    box-shadow: 0px 1px 0px var(--line-color);
+}
+.header_left,
+.header_right{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.back{
+    width: 20px;
+    height: 30px;
+    background-color: #F4F6FA;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #878E9C;
+    border: 1px solid var(--line-color);
+}
+
+.logo{
+    cursor: pointer;
+}
+
+.divier{
+    width: 1px;
+    height: 30px;
+    background-color: var(--line-color);
+    margin: 0 10px;
+}
+
+.design_title{
+    font-size: 16px;
+    font-weight: 700;
+    color: #363636;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
